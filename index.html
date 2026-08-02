@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>System Maintenance — Mahmoud</title>
+<meta name="description" content="Scheduled system maintenance in progress." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient background -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <main class="page">
+
+    <div class="content">
+
+      <!-- Eyebrow / signature terminal line -->
+      <div class="terminal-tag" role="status">
+        <span class="dot-live"></span>
+        <span class="terminal-text">root@server:~$ status --check</span>
+        <span class="cursor">▌</span>
+      </div>
+
+      <h1 class="title">
+        <span class="title-line">SYSTEM</span>
+        <span class="title-line accent">MAINTENANCE</span>
+      </h1>
+
+      <p class="subtitle">All our servers and services are currently offline for scheduled maintenance.</p>
+
+      <p class="description">
+        Hosted websites, databases, APIs, and cloud services are also affected
+        while important updates and security improvements are being completed.
+        We appreciate your patience and will restore all services as soon as possible.
+      </p>
+
+      <!-- Countdown -->
+      <section class="countdown" aria-label="Estimated time remaining">
+        <div class="time-block">
+          <span class="time-value" id="hours">00</span>
+          <span class="time-label">Hours</span>
+        </div>
+        <span class="time-sep">:</span>
+        <div class="time-block">
+          <span class="time-value" id="minutes">00</span>
+          <span class="time-label">Minutes</span>
+        </div>
+        <span class="time-sep">:</span>
+        <div class="time-block">
+          <span class="time-value" id="seconds">00</span>
+          <span class="time-label">Seconds</span>
+        </div>
+      </section>
+
+      <p class="coming-soon" id="comingSoon" aria-live="polite"></p>
+
+      <!-- Status Panel -->
+      <section class="status-panel" aria-label="Service status">
+        <div class="status-panel-header">
+          <span class="status-panel-title">Service Status</span>
+          <span class="status-panel-refresh" id="refresh-label">live · refreshed just now</span>
+        </div>
+
+        <ul class="status-list">
+          <li class="status-item">
+            <span class="status-name">Main Server</span>
+            <span class="status-badge badge-maintenance"><i class="pulse-dot"></i>Maintenance</span>
+          </li>
+          <li class="status-item">
+            <span class="status-name">APIs</span>
+            <span class="status-badge badge-offline"><i class="pulse-dot"></i>Offline</span>
+          </li>
+          <li class="status-item">
+            <span class="status-name">Database</span>
+            <span class="status-badge badge-updating"><i class="pulse-dot"></i>Updating</span>
+          </li>
+          <li class="status-item">
+            <span class="status-name">Hosting Services</span>
+            <span class="status-badge badge-maintenance"><i class="pulse-dot"></i>Maintenance</span>
+          </li>
+          <li class="status-item">
+            <span class="status-name">Websites</span>
+            <span class="status-badge badge-maintenance"><i class="pulse-dot"></i>Under Maintenance</span>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+
+    <footer class="footer">
+      <p class="footer-signoff">Best Regards,</p>
+      <p class="footer-name">Eng. Mahmoud</p>
+      <p class="footer-note">All servers and websites are currently under maintenance.</p>
+    </footer>
+
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
